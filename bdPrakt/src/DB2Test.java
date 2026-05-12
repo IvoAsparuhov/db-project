@@ -35,7 +35,7 @@ public class DB2Test {
 
         try {
 
-            connection = DriverManager.getConnection("jdbc:db2://62.44.108.24:50000/SAMPLE:currentSchema=FN8MI0700230;", "db2admin", "db2admin");
+            connection = DriverManager.getConnection("jdbc:db2://YOUR_HOST:50000/SAMPLE:currentSchema=YOUR_SCHEMA;", "YOUR_USERNAME", "YOUR_PASSWORD");
 
             statement = connection.createStatement();
 
